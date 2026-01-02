@@ -1,0 +1,5 @@
+{
+  "name": "Iqra University RAG Chatbot",
+  "description": "A simple RAG-based chatbot to answer questions about Iqra University using a local knowledge base and the Gemini API.",
+  "requestFramePermissions": []
+}
